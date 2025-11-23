@@ -1,0 +1,4 @@
+com\example\demo\DemoApplication.class
+com\example\demo\SecurityConfig$AudienceValidator.class
+com\example\demo\SecurityConfig.class
+com\example\demo\AuthContoller.class
